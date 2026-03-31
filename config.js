@@ -3,8 +3,7 @@
 // แก้ไขที่นี่ที่เดียว ไม่ต้องแตะไฟล์อื่น
 // ============================================================
 
-const CONFIG = {
-  APPS_SCRIPT_URL: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",
+const CONFIG = {APPS_SCRIPT_URL: "https://script.google.com/a/macros/th.giftwiseasia.com/s/AKfycbzBacrwdidfV742rQjHGVdIWpSiKe2KEXhiixwcSmEwkK5e3fvbxxKpeQ1kTvJcSV0Jdg/exec",
   CLAUDE_MODEL: "claude-sonnet-4-20250514",
   APP_NAME: "Accounting Ops Hub",
   COMPANY: "Giftwise",
